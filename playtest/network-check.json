@@ -1,0 +1,492 @@
+[
+  {
+    "type": "response",
+    "url": "http://localhost:4179/",
+    "status": 200,
+    "mime": "text/html"
+  },
+  {
+    "type": "finish",
+    "requestId": "FD51D4A119A074FD4C21C4AAD0C9D285"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/index-CIObMssI.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.2"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/peerjs-CSVow_Bc.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.4"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/three-LDk1B33p.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.3"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/music/menu.m4a",
+    "status": 200,
+    "mime": "audio/mp4"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.8"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/music/level1.m4a",
+    "status": 200,
+    "mime": "audio/mp4"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.9"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/favicon.ico",
+    "status": 200,
+    "mime": "application/octet-stream"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.10"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/music/level2.m4a",
+    "status": 200,
+    "mime": "audio/mp4"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.11"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/music/level3.m4a",
+    "status": 200,
+    "mime": "audio/mp4"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.12"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/music/victory.m4a",
+    "status": 200,
+    "mime": "audio/mp4"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.13"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/sfx/shoot.ogg",
+    "status": 200,
+    "mime": "audio/ogg"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.14"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/sfx/explode.ogg",
+    "status": 200,
+    "mime": "audio/ogg"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.15"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/sfx/hit.ogg",
+    "status": 200,
+    "mime": "audio/ogg"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.16"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/assets/sfx/ui.ogg",
+    "status": 200,
+    "mime": "audio/ogg"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.17"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/character-b.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.19"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/character-a.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/character-c.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.18"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.20"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/blaster-a.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/character-d.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/character-e.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.23"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.21"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/blaster-b.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.22"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/bullet-foam.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/template-wall-half.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-kit/rock.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-station-kit/container.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/template-floor-big.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.24"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.25"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.32"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.28"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.26"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.34"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-kit/barrel.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-kit/meteor.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/template-wall.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/template-floor.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-kit/machine_barrel.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/gate.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.27"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.29"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.31"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.33"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.30"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/corridor.glb",
+    "status": 200,
+    "mime": "model/gltf-binary"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/Textures/texture-a.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/Textures/texture-c.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.35"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/Textures/texture-b.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/Textures/texture-d.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.36"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.38"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.39"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.37"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blocky-characters/Textures/texture-e.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.41"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.40"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/space-station-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/blaster-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.45"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.42"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.43"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.46"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.47"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.44"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.48"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.49"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.50"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/models/modular-space-kit/Textures/colormap.png",
+    "status": 200,
+    "mime": "image/png"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.51"
+  },
+  {
+    "type": "response",
+    "url": "http://localhost:4179/favicon.ico",
+    "status": 200,
+    "mime": "application/octet-stream"
+  },
+  {
+    "type": "finish",
+    "requestId": "94483.52"
+  }
+]

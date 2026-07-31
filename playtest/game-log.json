@@ -1,0 +1,12 @@
+{
+  "menuShot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/menu.png",
+  "hostShot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/hosting.png",
+  "overlayShot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/first-run-overlay.png",
+  "settingsShot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/settings.png",
+  "gameShot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/gameplay.png",
+  "logs": [
+    "[log] [Assets] Models loaded: 19 rock, meteor, barrel, machine, player0, enemy-drone, player1, enemy-corruptor, blaster, enemy-sentinel, blaster-enemy, bullet, wall, floor, crate, floor-big, gate, wall-half, corridor",
+    "[log] [Assets] Models loaded: 19 barrel, meteor, rock, machine, player0, player1, enemy-sentinel, blaster-enemy, enemy-corruptor, blaster, crate, enemy-drone, bullet, wall-half, floor, wall, floor-big, gate, corridor",
+    "[modelStatus] {\"loaded\":[\"barrel\",\"meteor\",\"rock\",\"machine\",\"player0\",\"player1\",\"enemy-sentinel\",\"blaster-enemy\",\"enemy-corruptor\",\"blaster\",\"crate\",\"enemy-drone\",\"bullet\",\"wall-half\",\"floor\",\"wall\",\"floor-big\",\"gate\",\"corridor\"],\"expected\":[\"player0\",\"player1\",\"enemy-drone\",\"enemy-sentinel\",\"enemy-corruptor\",\"blaster\",\"blaster-enemy\",\"bullet\",\"crate\",\"barrel\",\"rock\",\"meteor\",\"machine\",\"wall\",\"wall-half\",\"floor\",\"floor-big\",\"gate\",\"corridor\"]}"
+  ]
+}

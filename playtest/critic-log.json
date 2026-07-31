@@ -1,0 +1,105 @@
+{
+  "screenshots": {
+    "menu": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-menu.png",
+    "menuAfterSettings": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-menu-after-settings.png",
+    "settingsInitial": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-settings-initial.png",
+    "settingsMutated": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-settings-mutated.png",
+    "briefing": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-briefing.png",
+    "gameplayStart": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-gameplay-start.png",
+    "gameplayAction": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-gameplay-action.png",
+    "pause": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-pause.png",
+    "pauseSettings": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-pause-settings.png",
+    "menuReturn": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-menu-return.png",
+    "continue": "/Users/zackbook14m5/dragon-arena-6/game/playtest/critic-continue.png"
+  },
+  "settingsBefore": {},
+  "settingsAfter": {
+    "master": 0.95,
+    "music": 0.65,
+    "sfx": 0.85,
+    "musicEnabled": false,
+    "sfxEnabled": false,
+    "voiceEnabled": false,
+    "shadows": false,
+    "fullscreen": false
+  },
+  "settingsReset": {
+    "master": 0.8,
+    "music": 0.5,
+    "sfx": 0.7,
+    "musicEnabled": true,
+    "sfxEnabled": true,
+    "voiceEnabled": true,
+    "shadows": true,
+    "fullscreen": false
+  },
+  "finalState": {
+    "t": 7.567,
+    "level": 0,
+    "wave": 0,
+    "phase": "playing",
+    "objective": "Clear the dock perimeter (3 left, wave 1/3)",
+    "players": [
+      {
+        "idx": 0,
+        "x": -2,
+        "z": 0,
+        "yaw": -0.927,
+        "health": 100,
+        "maxHealth": 100,
+        "down": false,
+        "revive": 0
+      },
+      {
+        "idx": 1,
+        "x": 2,
+        "z": 0,
+        "yaw": 0,
+        "health": 100,
+        "maxHealth": 100,
+        "down": false,
+        "revive": 0
+      }
+    ],
+    "enemies": [
+      {
+        "id": 1,
+        "type": "drone",
+        "x": -8.518,
+        "z": 5.703,
+        "yaw": 2.29,
+        "health": 28,
+        "maxHealth": 28,
+        "state": "chase"
+      },
+      {
+        "id": 2,
+        "type": "drone",
+        "x": -8.518,
+        "z": 5.703,
+        "yaw": 2.29,
+        "health": 28,
+        "maxHealth": 28,
+        "state": "chase"
+      },
+      {
+        "id": 3,
+        "type": "drone",
+        "x": 10.549,
+        "z": 7.481,
+        "yaw": -2.29,
+        "health": 28,
+        "maxHealth": 28,
+        "state": "chase"
+      }
+    ],
+    "bullets": []
+  },
+  "dialogTexts": [
+    {
+      "type": "alert",
+      "message": "Share room code: 687989"
+    }
+  ],
+  "logs": []
+}

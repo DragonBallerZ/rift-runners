@@ -1,0 +1,156 @@
+{
+  "logs": [
+    "[check] settings open: {\"visible\":true,\"ranges\":[{\"i\":0,\"value\":0.8},{\"i\":1,\"value\":0.5},{\"i\":2,\"value\":0.7}],\"checks\":[{\"i\":0,\"checked\":true,\"label\":\"Music\"},{\"i\":1,\"checked\":true,\"label\":\"Sound Effects\"},{\"i\":2,\"checked\":true,\"label\":\"Voice Over\"},{\"i\":3,\"checked\":true,\"label\":\"Shadows\"}]}",
+    "[check] settings changed: {\"visible\":true,\"ranges\":[{\"i\":0,\"value\":0.8},{\"i\":1,\"value\":0.5},{\"i\":2,\"value\":0.25}],\"checks\":[{\"i\":0,\"checked\":true,\"label\":\"Music\"},{\"i\":1,\"checked\":false,\"label\":\"Sound Effects\"},{\"i\":2,\"checked\":false,\"label\":\"Voice Over\"},{\"i\":3,\"checked\":true,\"label\":\"Shadows\"}]}",
+    "[check] menu visible after goMenu: true",
+    "[check] settings persisted: {\"visible\":true,\"ranges\":[{\"i\":0,\"value\":0.8},{\"i\":1,\"value\":0.5},{\"i\":2,\"value\":0.25}],\"checks\":[{\"i\":0,\"checked\":true,\"label\":\"Music\"},{\"i\":1,\"checked\":false,\"label\":\"Sound Effects\"},{\"i\":2,\"checked\":false,\"label\":\"Voice Over\"},{\"i\":3,\"checked\":true,\"label\":\"Shadows\"}]}",
+    "[check] before escape: {\"pauseDisplay\":\"none\",\"pauseOpacity\":\"1\",\"pauseZ\":\"100\",\"phase\":\"playing\"}",
+    "[check] after escape: {\"pauseDisplay\":\"flex\",\"pauseOpacity\":\"1\",\"pauseZ\":\"100\",\"phase\":\"playing\"}",
+    "[check] after resume: {\"pauseDisplay\":\"none\",\"pauseOpacity\":\"1\",\"pauseZ\":\"100\",\"phase\":\"playing\"}",
+    "[check] after empty join click: {\"menuVisible\":true,\"phase\":\"playing\",\"hasInput\":true}",
+    "[check] final menu visible: true"
+  ],
+  "settingsOpen": {
+    "visible": true,
+    "ranges": [
+      {
+        "i": 0,
+        "value": 0.8
+      },
+      {
+        "i": 1,
+        "value": 0.5
+      },
+      {
+        "i": 2,
+        "value": 0.7
+      }
+    ],
+    "checks": [
+      {
+        "i": 0,
+        "checked": true,
+        "label": "Music"
+      },
+      {
+        "i": 1,
+        "checked": true,
+        "label": "Sound Effects"
+      },
+      {
+        "i": 2,
+        "checked": true,
+        "label": "Voice Over"
+      },
+      {
+        "i": 3,
+        "checked": true,
+        "label": "Shadows"
+      }
+    ]
+  },
+  "settingsChanged": {
+    "visible": true,
+    "ranges": [
+      {
+        "i": 0,
+        "value": 0.8
+      },
+      {
+        "i": 1,
+        "value": 0.5
+      },
+      {
+        "i": 2,
+        "value": 0.25
+      }
+    ],
+    "checks": [
+      {
+        "i": 0,
+        "checked": true,
+        "label": "Music"
+      },
+      {
+        "i": 1,
+        "checked": false,
+        "label": "Sound Effects"
+      },
+      {
+        "i": 2,
+        "checked": false,
+        "label": "Voice Over"
+      },
+      {
+        "i": 3,
+        "checked": true,
+        "label": "Shadows"
+      }
+    ]
+  },
+  "settingsPersisted": {
+    "visible": true,
+    "ranges": [
+      {
+        "i": 0,
+        "value": 0.8
+      },
+      {
+        "i": 1,
+        "value": 0.5
+      },
+      {
+        "i": 2,
+        "value": 0.25
+      }
+    ],
+    "checks": [
+      {
+        "i": 0,
+        "checked": true,
+        "label": "Music"
+      },
+      {
+        "i": 1,
+        "checked": false,
+        "label": "Sound Effects"
+      },
+      {
+        "i": 2,
+        "checked": false,
+        "label": "Voice Over"
+      },
+      {
+        "i": 3,
+        "checked": true,
+        "label": "Shadows"
+      }
+    ]
+  },
+  "beforePause": {
+    "pauseDisplay": "none",
+    "pauseOpacity": "1",
+    "pauseZ": "100",
+    "phase": "playing"
+  },
+  "afterPause": {
+    "pauseDisplay": "flex",
+    "pauseOpacity": "1",
+    "pauseZ": "100",
+    "phase": "playing"
+  },
+  "afterResume": {
+    "pauseDisplay": "none",
+    "pauseOpacity": "1",
+    "pauseZ": "100",
+    "phase": "playing"
+  },
+  "afterMenu": {
+    "menuVisible": true,
+    "phase": "playing",
+    "hasInput": true
+  },
+  "afterMenuReturn": {
+    "menuVisible": true
+  }
+}

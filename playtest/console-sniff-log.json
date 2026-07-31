@@ -1,0 +1,6 @@
+{
+  "logs": [
+    "[console log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player1, enemy-corruptor, blaster, enemy-drone, player0, blaster-enemy, crate, enemy-sentinel, floor, bullet, wall, gate, wall-half, floor-big, corridor",
+    "[cdp log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player1, enemy-corruptor, blaster, enemy-drone, player0, blaster-enemy, crate, enemy-sentinel, floor, bullet, wall, gate, wall-half, floor-big, corridor"
+  ]
+}

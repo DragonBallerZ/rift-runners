@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+*.log
+playtest/critic-fresh/
+playtest/**/*.png
+.dragon/
+*.tmp
+*.local

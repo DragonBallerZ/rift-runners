@@ -1,0 +1,15 @@
+{
+  "name": "rift-runners",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "shared"],
+  "scripts": {
+    "build": "npm run build --workspace=client",
+    "preview": "npm run preview --workspace=client",
+    "dev": "npm run dev --workspace=client"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4"
+  }
+}

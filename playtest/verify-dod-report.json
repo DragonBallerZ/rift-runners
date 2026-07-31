@@ -1,0 +1,22 @@
+{
+  "build": true,
+  "hostingToast": true,
+  "pause": true,
+  "revive": true,
+  "settingsFullscreen": true,
+  "errors": [],
+  "screenshots": {
+    "hosting": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-hosting.png",
+    "toastCopy": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-toast-copy.png",
+    "firstRunOverlay": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-first-run-overlay.png",
+    "gameplay": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-gameplay.png",
+    "pause": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-pause.png",
+    "revive": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-revive.png",
+    "settingsFullscreen": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-settings-fullscreen.png"
+  },
+  "logs": [
+    "[log] [Assets] Models loaded: 19 machine, barrel, rock, meteor, player0, enemy-drone, player1, enemy-sentinel, enemy-corruptor, blaster-enemy, bullet, crate, blaster, wall-half, floor-big, corridor, wall, floor, gate",
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, enemy-drone, enemy-sentinel, player1, blaster, enemy-corruptor, crate, bullet, wall, blaster-enemy, wall-half, floor, floor-big, gate, corridor",
+    "[host toast text] Room code copied to clipboard"
+  ]
+}
