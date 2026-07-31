@@ -22,3 +22,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 
 - Revive render now correctly syncs between `game.state.players` and `game.players` for automated probes.
+- GitHub Pages favicon path made relative to the `/rift-runners/` subpath.
+
+### Deployment
+
+- Live GitHub Pages URL: https://dragonballerz.github.io/rift-runners/.
