@@ -2,24 +2,24 @@
   "url": "https://dragonballerz.github.io/rift-runners/",
   "modelStatus": {
     "loaded": [
-      "rock",
-      "machine",
       "barrel",
+      "rock",
       "meteor",
+      "machine",
       "player0",
       "player1",
       "enemy-drone",
       "enemy-corruptor",
-      "blaster",
-      "crate",
-      "blaster-enemy",
-      "floor",
-      "bullet",
       "enemy-sentinel",
+      "blaster",
+      "blaster-enemy",
+      "crate",
+      "bullet",
+      "wall",
       "wall-half",
       "floor-big",
-      "wall",
       "corridor",
+      "floor",
       "gate"
     ],
     "expected": [
@@ -47,8 +47,8 @@
   },
   "failures": [],
   "logs": [
-    "[log] [Assets] Models loaded: 19 machine, rock, barrel, meteor, enemy-corruptor, enemy-sentinel, enemy-drone, player0, player1, blaster, blaster-enemy, bullet, wall-half, corridor, wall, floor, floor-big, gate, crate",
-    "[log] [Assets] Models loaded: 19 rock, machine, barrel, meteor, player0, player1, enemy-drone, enemy-corruptor, blaster, crate, blaster-enemy, floor, bullet, enemy-sentinel, wall-half, floor-big, wall, corridor, gate"
+    "[log] [Assets] Models loaded: 19 barrel, meteor, rock, machine, player1, player0, enemy-sentinel, blaster-enemy, bullet, blaster, enemy-corruptor, corridor, floor-big, gate, floor, wall, wall-half, crate, enemy-drone",
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, player1, enemy-drone, enemy-corruptor, enemy-sentinel, blaster, blaster-enemy, crate, bullet, wall, wall-half, floor-big, corridor, floor, gate"
   ],
   "screenshot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-live.png"
 }

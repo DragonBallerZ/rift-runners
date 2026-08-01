@@ -22,6 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Improved combat feedback: muzzle flash, enemy hit-flash, impact/kill particles, screen shake, knockback, and dash-shaped bullets.
 - Locked camera helper (`Game.cameraLocked`) for deterministic screenshot framing.
+- Updated `QUALITY.md` row 7 with the clean `gh-pages` deploy SHA (`986179a`) and refreshed `playtest/verify-live-report.json`.
 
 ### Fixed
 

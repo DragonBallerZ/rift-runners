@@ -71,6 +71,7 @@ Ledger frozen: 2026-07-31.
   - All 19 models load.
   - Zero console errors and zero HTTP 404s.
 - Deploy shape: `dist/` pushed to orphan `gh-pages` branch of `DragonBallerZ/rift-runners`.
+- Clean deploy SHA: `986179a`.
 
 ## CRITIC DEBT (honest gaps found by the critic run)
 
