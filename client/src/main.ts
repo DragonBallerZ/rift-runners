@@ -59,6 +59,7 @@ let modelCache: ModelCache | undefined;
 let audioStarted = false;
 let overlayDismissed = false;
 let assetsReady: Promise<void>;
+let hostedCode = '';
 
 function ensureAudio() {
   if (audioStarted) return;
@@ -247,6 +248,7 @@ async function startHost() {
     onError: (e) => { showToast(`Network error: ${e}`, 'error'); goMenu(); },
   });
   const code = await net.host();
+  hostedCode = code;
   showHostingScreen(code);
 }
 
@@ -317,6 +319,106 @@ function loopHUD() {
   requestAnimationFrame(loopHUD);
 }
 
+function ownerName(obj: THREE.Object3D, root: THREE.Object3D): string {
+  let o: THREE.Object3D | null = obj;
+  while (o) {
+    if (o.name) {
+      if (o.name === 'wall' || o.name.startsWith('prop-') || o.name === 'player') return o.name;
+    }
+    if (o === root) return '';
+    o = o.parent;
+  }
+  return '';
+}
+
+function runGeometryCheck(gameInstance: Game) {
+  const raycaster = new THREE.Raycaster();
+  const checks: any[] = [];
+
+  const walls: THREE.Object3D[] = [];
+  gameInstance.levelRoot.traverse((child) => {
+    if (child.name === 'wall') walls.push(child);
+  });
+  const cameraPos = gameInstance.camera.position.clone();
+  let wallOk = 0;
+  let wallFail = 0;
+  for (const w of walls) {
+    const box = new THREE.Box3().setFromObject(w);
+    const center = box.getCenter(new THREE.Vector3());
+    const dir = center.clone().sub(cameraPos).normalize();
+    raycaster.set(cameraPos, dir);
+    const hits = raycaster.intersectObject(gameInstance.levelRoot, true);
+    if (hits.length && ownerName(hits[0].object, gameInstance.levelRoot).includes('wall')) {
+      wallOk++;
+    } else {
+      wallFail++;
+    }
+  }
+  checks.push({ name: 'wallVisibility', pass: wallFail === 0, ok: wallOk, total: walls.length, fail: wallFail });
+
+  const props: THREE.Object3D[] = [];
+  gameInstance.levelRoot.traverse((child) => {
+    if (child.name && child.name.startsWith('prop-')) props.push(child);
+  });
+  let groundOk = 0;
+  let groundFail = 0;
+  for (const p of props) {
+    const box = new THREE.Box3().setFromObject(p);
+    const center = box.getCenter(new THREE.Vector3());
+    const start = new THREE.Vector3(center.x, Math.max(box.max.y + 1, center.y + 1), center.z);
+    raycaster.set(start, new THREE.Vector3(0, -1, 0));
+    const hits = raycaster.intersectObject(gameInstance.levelRoot, true);
+    if (hits.length && hits[0].point.y <= 0.05) {
+      groundOk++;
+    } else if (box.min.y <= 0.15) {
+      groundOk++;
+    } else {
+      groundFail++;
+    }
+  }
+  checks.push({ name: 'groundedProps', pass: groundFail === 0, ok: groundOk, total: props.length, fail: groundFail });
+
+  let forwardOk = 0;
+  let forwardFail = 0;
+  for (const g of gameInstance.renderers.players) {
+    const gun = g.getObjectByName('gun');
+    if (!gun) { forwardFail++; continue; }
+    const playerPos = new THREE.Vector3();
+    g.getWorldPosition(playerPos);
+    const gunPos = new THREE.Vector3();
+    gun.getWorldPosition(gunPos);
+    const toGun = gunPos.clone().sub(playerPos).normalize();
+    const forward = new THREE.Vector3(0, 0, 1).applyEuler(g.rotation);
+    const dot = toGun.dot(forward);
+    if (dot > 0.3) forwardOk++; else forwardFail++;
+  }
+  checks.push({ name: 'heldForward', pass: forwardFail === 0, ok: forwardOk, total: gameInstance.renderers.players.length, fail: forwardFail });
+
+  const spawns = gameInstance.players.map((p) => ({ x: p.x, z: p.z }));
+  const enemies = gameInstance.state.enemies.map((e) => ({ x: e.x, z: e.z }));
+  let playerMin = Infinity;
+  for (let i = 0; i < spawns.length; i++) {
+    for (let j = i + 1; j < spawns.length; j++) {
+      const d = Math.hypot(spawns[i].x - spawns[j].x, spawns[i].z - spawns[j].z);
+      if (d < playerMin) playerMin = d;
+    }
+  }
+  let enemyMin: number | null = null;
+  if (enemies.length) {
+    enemyMin = Infinity;
+    for (const p of spawns) {
+      for (const e of enemies) {
+        const d = Math.hypot(p.x - e.x, p.z - e.z);
+        if (d < (enemyMin as number)) enemyMin = d;
+      }
+    }
+  }
+  checks.push({ name: 'spawnsDispersed', pass: playerMin >= 1.5, playerMin, enemyMin });
+
+  const passed = checks.every((c) => c.pass);
+  return { passed, checks, timestamp: new Date().toISOString() };
+}
+
 try {
   buildUI();
   assetsReady = loadAssets();
@@ -330,6 +432,9 @@ try {
     startSolo,
     startHost,
     startJoin: (code: string) => startJoin(code),
+    startJoinWithCode: (code: string) => startJoin(code),
+    getHostCode: () => hostedCode,
+    startLevel: (level: number) => startGame('solo', 0, Math.max(0, Math.min(level, LEVELS.length - 1))),
     continueGame,
     openSettings,
     goMenu: () => goMenu(),
@@ -345,6 +450,11 @@ try {
       loaded: modelCache ? modelCache.getLoadedNames() : [],
       expected: ['player0','player1','enemy-drone','enemy-sentinel','enemy-corruptor','blaster','blaster-enemy','bullet','crate','barrel','rock','meteor','machine','wall','wall-half','floor','floor-big','gate','corridor'],
     }),
+    scene: () => game.scene,
+    camera: () => game.camera,
+    renderer: () => game.renderer,
+    levelRoot: () => game.levelRoot,
+    geometryCheck: () => runGeometryCheck(game),
     setInput: (input: Partial<typeof game.localInput>) => {
       if (!game) return;
       game.testInput = { ...game.localInput, ...input };

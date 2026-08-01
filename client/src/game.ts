@@ -253,6 +253,7 @@ export class Game {
       }
       m.castShadow = true;
       m.receiveShadow = true;
+      m.name = 'wall';
       root.add(m);
     }
 
@@ -267,6 +268,7 @@ export class Game {
 
   createProp(type: string): THREE.Group {
     const g = new THREE.Group();
+    g.name = `prop-${type}`;
     if (type === 'crate' && this.models?.has('crate')) {
       const m = this.models.fit('crate', 1.4, 1.4, 1.4, true);
       if (m) { g.add(m); return g; }
@@ -353,6 +355,7 @@ export class Game {
 
   createCharacterMesh(idx: number): THREE.Group {
     const g = new THREE.Group();
+    g.name = 'player';
     const bodyColor = idx === 0 ? 0x2e7d7d : 0x9a3b6e;
     addShadow(g, 0.55);
 

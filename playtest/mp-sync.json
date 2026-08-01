@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "phaseFail": false,
+  "synced": true,
+  "hostPosition": {
+    "idx": 0,
+    "x": 2.7999999999999994,
+    "z": 0.9599999999999992,
+    "yaw": -0.2,
+    "health": 100,
+    "maxHealth": 100,
+    "down": false,
+    "revive": 0
+  },
+  "guestPosition": {
+    "idx": 0,
+    "x": 2.7999999999999994,
+    "z": 0.9599999999999992,
+    "yaw": -0.2,
+    "health": 100,
+    "maxHealth": 100,
+    "down": false,
+    "revive": 0
+  },
+  "delta": {
+    "x": 0,
+    "z": 0,
+    "distance": 0
+  },
+  "noErrors": true,
+  "hostPhase": "playing",
+  "guestPhase": "playing",
+  "hostPlayer1Exists": true,
+  "guestPlayer1Exists": true,
+  "screenshots": {
+    "host": "/Users/zackbook14m5/dragon-arena-6/game/playtest/client-a.png",
+    "guest": "/Users/zackbook14m5/dragon-arena-6/game/playtest/client-b.png"
+  },
+  "hostLogs": [
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, enemy-drone, player1, enemy-sentinel, crate, enemy-corruptor, blaster, bullet, blaster-enemy, wall-half, wall, floor, floor-big, gate, corridor",
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, enemy-sentinel, player1, enemy-drone, blaster, crate, enemy-corruptor, blaster-enemy, wall-half, bullet, wall, floor, gate, floor-big, corridor"
+  ],
+  "guestLogs": [
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player1, enemy-drone, enemy-corruptor, enemy-sentinel, bullet, player0, blaster-enemy, blaster, crate, wall, wall-half, floor, floor-big, gate, corridor",
+    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, enemy-drone, enemy-corruptor, blaster, player1, enemy-sentinel, wall, blaster-enemy, bullet, crate, wall-half, floor, floor-big, gate, corridor"
+  ],
+  "timestamp": "2026-08-01T00:10:37.809Z"
+}

@@ -6,8 +6,17 @@ dist/
 .vscode/
 .idea/
 *.log
+!assets/fetch.log
 playtest/critic-fresh/
+!playtest/critic-fresh/report.json
 playtest/**/*.png
+!playtest/verify-geometry.png
+!playtest/client-a.png
+!playtest/client-b.png
+!playtest/campaign-level0.png
+!playtest/campaign-level1.png
+!playtest/campaign-level2.png
+!playtest/campaign-continue.png
 .dragon/
 *.tmp
 *.local

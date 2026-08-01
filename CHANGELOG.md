@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `QUALITY.md` acceptance ledger mapping each `PASS-BAR.md` row to artifact evidence and CRITIC DEBT.
+- `playtest/audio-probe.mjs` headless audio fidelity probe (decode + RMS/crest checks) producing `playtest/audio-probe.json`.
+- `playtest/campaign-probe.mjs` 3-level campaign + save/continue verification producing `playtest/campaign-probe.json` and per-level screenshots.
+- `.gitignore` exceptions for required evidence files: `assets/fetch.log`, `playtest/critic-fresh/report.json`, geometry/co-op/campaign PNGs.
 - Pause overlay with blur/dim and audio ducking.
 - Settings menu with master/music/SFX volume, audio toggles, shadows toggle, and fullscreen toggle.
 - Revive feedback: red down-light, red revivee tint, world-space green progress bar, and completion stinger.

@@ -1,0 +1,54 @@
+{
+  "url": "https://dragonballerz.github.io/rift-runners/",
+  "modelStatus": {
+    "loaded": [
+      "rock",
+      "machine",
+      "barrel",
+      "meteor",
+      "player0",
+      "player1",
+      "enemy-drone",
+      "enemy-corruptor",
+      "blaster",
+      "crate",
+      "blaster-enemy",
+      "floor",
+      "bullet",
+      "enemy-sentinel",
+      "wall-half",
+      "floor-big",
+      "wall",
+      "corridor",
+      "gate"
+    ],
+    "expected": [
+      "player0",
+      "player1",
+      "enemy-drone",
+      "enemy-sentinel",
+      "enemy-corruptor",
+      "blaster",
+      "blaster-enemy",
+      "bullet",
+      "crate",
+      "barrel",
+      "rock",
+      "meteor",
+      "machine",
+      "wall",
+      "wall-half",
+      "floor",
+      "floor-big",
+      "gate",
+      "corridor"
+    ],
+    "allModelsLoaded": true
+  },
+  "failures": [],
+  "logs": [
+    "[log] [Assets] Models loaded: 19 machine, rock, barrel, meteor, enemy-corruptor, enemy-sentinel, enemy-drone, player0, player1, blaster, blaster-enemy, bullet, wall-half, corridor, wall, floor, floor-big, gate, crate",
+    "[log] [Assets] Models loaded: 19 rock, machine, barrel, meteor, player0, player1, enemy-drone, enemy-corruptor, blaster, crate, blaster-enemy, floor, bullet, enemy-sentinel, wall-half, floor-big, wall, corridor, gate"
+  ],
+  "screenshot": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-live.png"
+}

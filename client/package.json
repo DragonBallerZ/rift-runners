@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "@types/three": "^0.167.2",
+    "peer": "^1.0.2",
     "puppeteer": "^25.4.0",
     "typescript": "^5.5.4",
     "vite": "^5.4.6"

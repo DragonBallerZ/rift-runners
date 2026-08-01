@@ -15,8 +15,8 @@
     "settingsFullscreen": "/Users/zackbook14m5/dragon-arena-6/game/playtest/verify-settings-fullscreen.png"
   },
   "logs": [
-    "[log] [Assets] Models loaded: 19 machine, barrel, rock, meteor, player0, enemy-drone, player1, enemy-sentinel, enemy-corruptor, blaster-enemy, bullet, crate, blaster, wall-half, floor-big, corridor, wall, floor, gate",
-    "[log] [Assets] Models loaded: 19 barrel, rock, meteor, machine, player0, enemy-drone, enemy-sentinel, player1, blaster, enemy-corruptor, crate, bullet, wall, blaster-enemy, wall-half, floor, floor-big, gate, corridor",
+    "[log] [Assets] Models loaded: 19 barrel, rock, machine, meteor, player0, player1, enemy-drone, enemy-sentinel, crate, enemy-corruptor, bullet, wall-half, blaster-enemy, blaster, floor-big, wall, corridor, floor, gate",
+    "[log] [Assets] Models loaded: 19 rock, meteor, barrel, machine, player0, enemy-drone, enemy-sentinel, crate, player1, blaster, blaster-enemy, wall-half, enemy-corruptor, bullet, floor, wall, floor-big, gate, corridor",
     "[host toast text] Room code copied to clipboard"
   ]
 }

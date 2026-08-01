@@ -31,10 +31,15 @@ export class NetworkSession {
   async host(): Promise<string> {
     this.role = 'host';
     this.roomCode = this.genCode();
+    const pjsHost = (globalThis as any).__peerjsHost ?? '0.peerjs.com';
+    const pjsPort = (globalThis as any).__peerjsPort ?? 443;
+    const pjsPath = (globalThis as any).__peerjsPath ?? '/';
+    const pjsSecure = (globalThis as any).__peerjsSecure ?? true;
     this.peer = new Peer(`rift-runners-${this.roomCode}-host`, {
-      host: '0.peerjs.com',
-      port: 443,
-      secure: true,
+      host: pjsHost,
+      port: pjsPort,
+      path: pjsPath,
+      secure: pjsSecure,
       debug: 1,
       config: {
         iceServers: [
@@ -57,10 +62,15 @@ export class NetworkSession {
   async join(code: string): Promise<void> {
     this.role = 'guest';
     this.roomCode = code;
+    const pjsHost = (globalThis as any).__peerjsHost ?? '0.peerjs.com';
+    const pjsPort = (globalThis as any).__peerjsPort ?? 443;
+    const pjsPath = (globalThis as any).__peerjsPath ?? '/';
+    const pjsSecure = (globalThis as any).__peerjsSecure ?? true;
     this.peer = new Peer({
-      host: '0.peerjs.com',
-      port: 443,
-      secure: true,
+      host: pjsHost,
+      port: pjsPort,
+      path: pjsPath,
+      secure: pjsSecure,
       debug: 1,
       config: {
         iceServers: [
