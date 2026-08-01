@@ -1,0 +1,89 @@
+{
+  "finalVerification": "Rift Runners PASS-BAR artifact audit",
+  "timestamp": "2026-08-01T01:13:03.942Z",
+  "allPassed": true,
+  "checked": 16,
+  "passed": 16,
+  "rows": [
+    {
+      "file": "QUALITY.md",
+      "detail": "8200 bytes",
+      "passed": true
+    },
+    {
+      "file": "assets/manifest.json",
+      "detail": "24577 bytes",
+      "passed": true
+    },
+    {
+      "file": "assets/fetch.log",
+      "detail": "11791 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/verify-geometry.png",
+      "detail": "175124 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/geometry-report.json",
+      "detail": "passed",
+      "passed": true
+    },
+    {
+      "file": "playtest/audio-probe.json",
+      "detail": "passed",
+      "passed": true
+    },
+    {
+      "file": "playtest/campaign-probe.json",
+      "detail": "passed",
+      "passed": true
+    },
+    {
+      "file": "playtest/campaign-level0.png",
+      "detail": "298946 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/campaign-level1.png",
+      "detail": "268251 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/campaign-level2.png",
+      "detail": "228913 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/campaign-continue.png",
+      "detail": "211216 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/mp-sync.json",
+      "detail": "passed",
+      "passed": true
+    },
+    {
+      "file": "playtest/client-a.png",
+      "detail": "152139 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/client-b.png",
+      "detail": "171579 bytes",
+      "passed": true
+    },
+    {
+      "file": "playtest/verify-live-report.json",
+      "detail": "passed",
+      "passed": true
+    },
+    {
+      "file": "playtest/critic-fresh/report.json",
+      "detail": "passed",
+      "passed": true
+    }
+  ]
+}

@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Revive feedback: red down-light, red revivee tint, world-space green progress bar, and completion stinger.
 - Co-op status/error toasts replacing native `alert()` calls.
 - `__gametest` API for automated playtesting and headless verification.
+- `playtest/final-verification.json` artifact audit summarizing PASS-BAR evidence status.
 
 ### Changed
 
